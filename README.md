@@ -1,81 +1,71 @@
-# Nuxt Starter
+# Martvibe
 
-![Netlify + Nuxt Starter Preview](nuxt-starter-preview.jpg)
+![Martvibe Preview](martvibe-preview.jpg)
 
----
+<div align="center">
+    <a href="https://app.netlify.com/start/deploy?repository=https://github.com/netlify-templates/nuxt-starter">
+        <img src="https://www.netlify.com/img/deploy/button.svg" alt="Deploy to Netlify" />
+    </a>
+</div>
 
-Nuxt Starter is a minimal template designed for creating quick landing pages, built with Nuxt 3 and Tailwind CSS.
-
-**View demo:** [https://demo-nuxt-starter.netlify.app/](https://demo-nuxt-starter.netlify.app/)
-
-## Deploy to Netlify
-
-Want to deploy immediately? Click this button
-
-[![Deploy to Netlify Button](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/netlify-templates/nuxt-starter)
-
-Clicking this button will create a new repo for you that looks exactly like this one, and sets that repo up immediately for deployment on Netlify.
+Martvibe is an elegant fusion fashion website built with Nuxt 3 and Tailwind CSS. It features a curated collection of Pakistani and Western styles, including hoodies, highnecks, and jewellery.
 
 ## Features
 
-- 🚀 Nuxt 3 with Vue 3
-- 🎨 Tailwind CSS for styling
-- 🖼️ Nuxt Image for optimized image handling
-- 🎯 Nuxt Icon for easy icon integration
-- 📱 Fully responsive design
-- ⚡ Fast and optimized performance
+- **Fusion Fashion:** A blend of Eastern elegance and Western chic.
+- **Responsive Design:** Optimized for all devices.
+- **Fast Performance:** Powered by Nuxt 3.
+- **Custom Assets:** Elegant SVG illustrations (no human models).
 
-A customizable Nuxt starter using:
+## Stack
 
-- [Nuxt](https://nuxt.com/) v3.x
-- [Tailwind CSS](https://tailwindcss.com/) v4.x
-- [Nuxt Icon](https://nuxt.com/modules/icon)
-- [Nuxt Image](https://nuxt.com/modules/image)
+A customizable Nuxt project using:
 
-| Prerequisites             |
-| :------------------------ |
-| [Node.js](https://nodejs.org/) v20.9+. |
-| (optional) [nvm](https://github.com/nvm-sh/nvm) for Node version management. |
+- [Nuxt 3](https://nuxt.com)
+- [Tailwind CSS](https://tailwindcss.com)
+- [Netlify](https://netlify.com)
 
+## Setup
 
-## Build Setup
+Make sure to install the dependencies:
 
 ```bash
-# install dependencies
-$ npm install
+# npm
+npm install
 
-# serve with hot reload at localhost:3000
-$ npm run dev
+# pnpm
+pnpm install
 
-# build for production and launch server
-$ npm run build
-
-# generate static project
-$ npm run generate
-
-# preview production build locally
-$ npm run preview
+# yarn
+yarn install
 ```
 
-## Project Structure
+## Development Server
 
+Start the development server on `http://localhost:3000`:
+
+```bash
+# npm
+npm run dev
+
+# pnpm
+pnpm run dev
+
+# yarn
+yarn run dev
 ```
-├── data/            # JSON file for content
-├── components/      # Vue components
-├── layouts/         # Layout components
-├── pages/           # Application pages
-├── public/          # Static files
-└── assets/          # Assets that need processing
+
+## Production
+
+Build the application for production:
+
+```bash
+# npm
+npm run build
+
+# pnpm
+pnpm run build
+
+# yarn
+yarn run build
 ```
-
-## Next Steps
-
-Here are a few suggestions on what to do next:
-
-- Check [Nuxt on Netlify documentation](https://docs.netlify.com/frameworks/nuxt/).
-- Check [Nuxt 3 documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
-- Explore [Tailwind CSS documentation](https://tailwindcss.com/docs) for styling options
-
-## Support
-
-If you get stuck along the way, get help in our [support forums](https://answers.netlify.com/).
