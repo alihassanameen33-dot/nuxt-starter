@@ -1,104 +1,104 @@
 {
   "hero": {
-    "title": "Build Blazing-Fast Websites with Nuxt.js & Netlify",
-    "description": "Craft high-performing, SEO-friendly web experiences with the dynamic power of Nuxt.js and the speed of Netlify's global edge network.",
-    "image": "images/hero.jpg",
-    "imageAlt": "Nuxt logo and title on abstract background",
+    "title": "Martvibe",
+    "description": "Where Eastern Elegance Meets Western Chic. Discover our exclusive collection of premium hoodies, highnecks, and exquisite jewellery.",
+    "image": "images/martvibe-hero.svg",
+    "imageAlt": "Martvibe Elegant Banner",
     "buttons": [
       {
-        "label": "Get Started Today",
-        "url": "https://www.netlify.com/"
+        "label": "Shop Now",
+        "url": "#collection"
       }
     ]
   },
   "logos": {
-    "title": "Trusted by the world's best",
+    "title": "Explore Our Categories",
     "icons": [
       {
-        "name": "i-simple-icons-gitlab"
+        "name": "icon-park-outline:clothes-hoodie"
       },
       {
-        "name": "i-simple-icons-github"
+        "name": "icon-park-outline:diamond-necklace"
       },
       {
-        "name": "i-simple-icons-openai"
+        "name": "icon-park-outline:dress"
       },
       {
-        "name": "i-simple-icons-google"
+        "name": "icon-park-outline:high-heeled-shoes"
       },
       {
-        "name": "i-simple-icons-netlify"
+        "name": "icon-park-outline:perfume"
       }
     ]
   },
   "features": {
-    "title": "Why choose Nuxt.js?",
-    "description": "Nuxt.js is a powerful framework built on top of Vue.js that provides an excellent developer experience.",
+    "title": "The Martvibe Experience",
+    "description": "We bring you the best of both worlds with a focus on quality, style, and modesty.",
     "items": [
       {
-        "title": "Server-Side Rendering",
-        "description": "Nuxt.js allows you to build SSR applications with Vue.js, ensuring fast initial page loads and better SEO."
+        "title": "Fusion Fashion",
+        "description": "A perfect blend of Pakistani tradition and Western modern cuts."
       },
       {
-        "title": "Static Site Generation",
-        "description": "You can pre-render pages at build time for static websites. This helps with performance and scalability by serving content directly from a CDN."
+        "title": "Premium Quality",
+        "description": "Hand-picked fabrics ensuring comfort and durability for every season."
       },
       {
-        "title": "Auto-Routing",
-        "description": "Nuxt automatically generates routes based on the file structure inside the pages directory, reducing the need for manual configuration."
+        "title": "Elegant Accessories",
+        "description": "Complete your look with our curated collection of fine jewellery."
       },
       {
-        "title": "File-based Configuration",
-        "description": "Nuxt uses a convention-over-configuration approach, allowing you to define configurations easily in nuxt.config.js without much boilerplate."
+        "title": "Modest & Chic",
+        "description": "Styles that respect your values while keeping you trendy."
       },
       {
-        "title": "Dynamic Imports",
-        "description": "It supports lazy loading of components with dynamic imports to improve performance by splitting the code into smaller chunks."
+        "title": "Fast Delivery",
+        "description": "Nationwide shipping across Pakistan with secure packaging."
       },
       {
-        "title": "SEO Friendly",
-        "description": "With SSR, SSG, and automatic meta tag handling, Nuxt.js ensures your application is SEO-friendly."
+        "title": "Customer Loved",
+        "description": "Join thousands of satisfied customers who trust Martvibe."
       }
     ]
   },
   "testimonials": {
-    "title": "What Our Users Are Saying",
-    "description": "Hear from our clients about their experiences working with Nuxt and Netlify.",
+    "title": "Trending Collection",
+    "description": "Our most loved items this season. Grab them before they are gone.",
     "items": [
       {
-        "quote": "Nuxt has made building our projects so much easier and more enjoyable! Its simple setup and powerful features help us create fast, responsive websites with minimal effort.",
+        "quote": "The ultimate comfort wear. Perfect for chilly evenings with a touch of style.",
         "author": {
-          "name": "Daniel H.",
-          "title": "Marketing Specialist at Some Company",
-          "avatar": "images/person-1.jpg"
+          "name": "Classic Hoodie",
+          "title": "PKR 2,500",
+          "avatar": "images/product-hoodie.svg"
         }
       },
       {
-        "quote": "The scalability offered by Netlify and the flexibility of Nuxt have allowed us to expand our site's functionality without worrying about performance issues. This combination is a powerful solution for any growing business.",
+        "quote": "Exquisite gold-plated necklace that adds a royal touch to any outfit.",
         "author": {
-          "name": "Sarah L.",
-          "title": "CEO at Some Company",
-          "avatar": "images/person-2.jpg"
+          "name": "Royal Necklace",
+          "title": "PKR 1,800",
+          "avatar": "images/product-necklace.svg"
         }
       },
       {
-        "quote": "Switching to Nuxt and Netlify was a game-changer for our development process. The seamless integration between the two platforms allowed us to deploy faster and with fewer headaches.",
+        "quote": "A stunning fusion dress perfect for formal gatherings and parties.",
         "author": {
-          "name": "Mark T.",
-          "title": "Frontend Engineer at Some Company",
-          "avatar": "images/person-3.jpg"
+          "name": "Eastern Fusion Dress",
+          "title": "PKR 4,500",
+          "avatar": "images/product-dress.svg"
         }
       }
     ]
   },
   "cta": {
-    "title": "Start Building with Nuxt & Netlify",
-    "description": "Let your next project be smarter, faster, and effortlessly deployable.",
+    "title": "Elevate Your Wardrobe Today",
+    "description": "Experience the elegance of Martvibe. Shop the latest trends now.",
     "buttons": [
       {
-        "label": "Get Started Today",
-        "url": "https://www.netlify.com/"
+        "label": "Visit Store",
+        "url": "#"
       }
     ]
   }
-} 
+}

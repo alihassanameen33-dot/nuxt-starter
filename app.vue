@@ -1,17 +1,21 @@
 <script setup>
 useHead({
-  htmlAttrs: { lang: "en-US" },
-  title: "Nuxt Starter",
+  title: "Martvibe - Elegant Fusion Fashion",
   meta: [
+    { name: "description", content: "Martvibe: Where Eastern Elegance Meets Western Chic. Discover our exclusive collection." },
     {
-      name: "description",
-      content:
-        "Nuxt Starter is a minimal template created for quick landing pages, built with Nuxt and Tailwind CSS.",
+      name: "twitter:card",
+      content: "summary_large_image",
+    },
+    {
+      name: "twitter:site",
+      content: "@martvibe",
+    },
+    {
+      name: "twitter:creator",
+      content: "@martvibe",
     },
   ],
-  bodyAttrs: {
-    class: 'font-display'
-  }
 });
 </script>
 
